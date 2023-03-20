@@ -22,7 +22,7 @@
 	<p><b>Test it!</b>
 	<p>First, you must login to Adaptive. You *must* always call these bookmarks from a existing logged-in Adaptive session in order to use them (as they will retrieve your current session ID).
 	<p>   Once logged into an Adaptive session: click on your bookmark and it should take you to the page!
-        <p><DT><A href='javascript:(function(){var shortURL=&quot;app?page=Modeling&service=page&zx=%22;var%20currentUrl=window.location.href;var%20URLBeginning=currentUrl.match(/live[^]*.adaptiveplanning.com/gi);var%20sessionId=currentUrl.match(/[?&]zx=([^&]+)/)[1];var%20newUrl=%22https://%22+URLBeginning+%22/%22+shortURL+sessionId;window.location.href=newUrl})(); return false;'>Modeling</A>
+        <p><DT><A href="javascript:(function(){var shortURL=&quot;app?page=Modeling&service=page&zx=%22;var%20currentUrl=window.location.href;var%20URLBeginning=currentUrl.match(/live[^]*.adaptiveplanning.com/gi);var%20sessionId=currentUrl.match(/[?&]zx=([^&]+)/)[1];var%20newUrl=%22https://%22+URLBeginning+%22/%22+shortURL+sessionId;window.location.href=newUrl})(); return false;">Modeling</A>
         <i> ---> This link will open your Model Management page (equivalent to MENU > Modeling > Model Management) </i>
 		<DT><A HREF="javascript:(function(){var shortURL=&quot;app?page=LevelPlansNew&service=external&zx=%22;var%20currentUrl=window.location.href;var%20URLBeginning=currentUrl.match(/live[^]*.adaptiveplanning.com/gi);var%20sessionId=currentUrl.match(/[?&]zx=([^&]+)/)[1];var%20newUrl=%22https://%22+URLBeginning+%22/%22+shortURL+sessionId;window.location.href=newUrl})();" ADD_DATE="1679283514">Lvls</A>
         <i> ---> This link will open your Levels page (equivalent to MENU > Modeling > Model Management > Levels) </i>
@@ -36,6 +36,11 @@
 		<i> ---> This link will open your User Assigned Sheets page (equivalent to MENU > Modeling > Model Management > User Assigned Sheets) </i>
    </DL><p>
 </DL><p>
+
+<a id="myLink" title="Click to do something"
+ href="PleaseEnableJavascript.html" onclick="MyFunction();return false;">link text</a>
+
+<a id="myLink" href="javascript:MyFunction();">link text</a>
 
 javascript:(function(){var shortURL="app?page=SheetAdminMenu&service=external&sp=EXyRBUCRf8a9c5b1c-33ed-4466-abf7-7e86eb4cbf07%2CSHEET&zx=";var currentUrl=window.location.href;var URLBeginning=currentUrl.match(/live[^]*.adaptiveplanning.com/gi);var sessionId=currentUrl.match(/[?&]zx=([^&]+)/)[1];var newUrl="https://"+URLBeginning+"/"+shortURL+sessionId;window.location.href=newUrl})();
 
