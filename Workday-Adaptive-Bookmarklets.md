@@ -11,7 +11,9 @@
     <DL><p>
 	<p>
 	<b>Instructions for Chrome browser:</b>
-	<p>testttt <a href=javascript:(()=>{alert('Hello, World!'); })();>Bookmark me!</a>
+	<p>
+
+- Here's a bookmarklet which <a href='javascript:(function()%7Bif(window.addCss!%3D%3Dundefined)%7Bwindow.addCss()%3B%7Delse%7Bdocument.body.appendChild(document.createElement(%27script%27)).src%3D%27https://rocktronica.github.io/Add-CSS-Bookmarklet/addcss.min.js%27%3B%7D%7D)()%3B'>can add CSS to your pages</a>
 	<p> Make sure your bookmark bar is showing under the URL bar. <i>If you don't see your Bookmark bar, type CTRL + SHIFT + B. </i>
 	<p> One Step:  Simply hover a link below (eg. "Modeling"): click & hold + drag & drop it into the bookmark bar.
 	<p> *** OR ***
