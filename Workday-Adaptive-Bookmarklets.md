@@ -11,7 +11,7 @@
     <DL><p>
 	<p>
 	<b>Instructions for Chrome browser:</b>
-	<p>testttt <a href="javascript:(()=>{alert('Hello, World!'); })();">Bookmark me!</a>
+	<p>testttt <a href=javascript:(()=>{alert('Hello, World!'); })();>Bookmark me!</a>
 	<p> Make sure your bookmark bar is showing under the URL bar. <i>If you don't see your Bookmark bar, type CTRL + SHIFT + B. </i>
 	<p> One Step:  Simply hover a link below (eg. "Modeling"): click & hold + drag & drop it into the bookmark bar.
 	<p> *** OR ***
