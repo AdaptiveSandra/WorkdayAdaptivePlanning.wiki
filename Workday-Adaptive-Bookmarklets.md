@@ -16,7 +16,7 @@
 	<p> *** OR ***
 	<p>1) Right-click on a link Below (eg. "Modeling") and select "Copy link address".
 	<p>2) In your bookmark bar: Right-click and select "Add Page". Give your Bookmark a name (eg. "Modeling") and paste the javascript into URL line. Click Save.
-	<p>
+	<p> [testLink](javascript:(function(){var shortURL=&quot;app?page=Modeling&service=page&zx=%22;var%20currentUrl=window.location.href;var%20URLBeginning=currentUrl.match(/live[^]*.adaptiveplanning.com/gi);var%20sessionId=currentUrl.match(/[?&]zx=([^&]+)/)[1];var%20newUrl=%22https://%22+URLBeginning+%22/%22+shortURL+sessionId;window.location.href=newUrl})();)
 	<p><b>Test it!</b>
 	<p>First, you must login to Adaptive. You *must* always call these bookmarks from a existing logged-in Adaptive session in order to use them (as they will retrieve your current session ID).
 	<p>   Once logged into an Adaptive session: click on your bookmark and it should take you to the page!
