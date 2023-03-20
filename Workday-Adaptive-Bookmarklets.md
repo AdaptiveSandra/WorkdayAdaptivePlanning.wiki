@@ -13,6 +13,7 @@
 	<b>Instructions for Chrome browser:</b>
 	<p>
         <p> Make sure your bookmark bar is showing under the URL bar. <i>If you don't see your Bookmark bar, type CTRL + SHIFT + B. </i>
+        <p>
 	<p> One Step:  Simply hover a link below (eg. "Modeling"): click & hold + drag & drop it into the bookmark bar.
 	<p> *** OR ***
 	<p>1) Right-click on a link Below (eg. "Modeling") and select "Copy link address".
